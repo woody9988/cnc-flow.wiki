@@ -115,6 +115,8 @@ Enabled or Disabled
 Whether a Step will populate the list on the main page or not.
 
 #### Different Step Options
+![image](https://github.com/woody9988/cnc-flow/assets/17785262/93aa55f3-d263-4a41-87d9-dcc6a3449c63)
+
 ##### Open GCODE
 This will allow you to open a dialog box to select the GCODE file you want to send.
 **NOTE:** You don't select the GCODE file here, this is just a template for when you are on the main screen, you can select the GCODE file you want.
