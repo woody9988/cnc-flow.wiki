@@ -78,3 +78,69 @@ This is to add a small delay between sending commands. Depending on the board an
 0.005 = 5 milliseconds
 I don't suggest going below 1ms.
 
+## Checklists
+
+### Dropdown Menu
+New - Create a new Checklist
+Load - Load an existing Checklist
+Reset - Resets an active Checklist so all boxes are "grey".
+
+### New Checklist
+The idea behind checklists is to setup a flow or process for the job you are trying to do. 
+For Example
+1. Load GCODE file
+2. Home X, Y & Z
+3. Set X0 Y0 Z0
+4. Run the loaded GCODE
+
+
+
+Checklists can have a maximum of 16 "steps".
+
+
+Cancel - Exits the Checklist Wizard without saving anything
+Finish - Exists and saves
+Next - Moves to the next Step
+Back - Moves back to the previous Step
+
+
+The first page allows you to set a Title/Name for the checklist. Clicking Next gets you onto "Step 1".
+
+Each Step is the same format, just with different options per Step.
+
+When finished creating the Checklist, click on Finish to save it.
+
+#### Status
+Enabled or Disabled
+Whether a Step will populate the list on the main page or not.
+
+#### Different Step Options
+##### Open GCODE
+This will allow you to open a dialog box to select the GCODE file you want to send.
+**NOTE:** You don't select the GCODE file here, this is just a template for when you are on the main screen, you can select the GCODE file you want.
+
+##### Run GCODE
+This starts streaming the "Loaded" GCODE.
+
+##### Send GCODE
+This allows you to write/send a specific GCODE command to send.
+EG: "G92 X0 Y0 Z0"
+
+Button Text - Text you want displayed on the button
+GCODE - What GCODE command you want to send
+Description - Allows for a more detailed description of the button.
+
+**NOTE:** The command to send should NOT be in quote.
+
+![image](https://github.com/woody9988/cnc-flow/assets/17785262/d39e2ab2-0e86-4809-aa6a-fe344b594683)
+![image](https://github.com/woody9988/cnc-flow/assets/17785262/8d8de1f9-a5c7-4afc-814b-3bea9f05b06e)
+![image](https://github.com/woody9988/cnc-flow/assets/17785262/96935b8f-59f0-4f72-b280-2c609819540e)
+
+##### Note
+This is a note to remind you to do something like "Turn on Spindle" or "Turn on shop vac". No commands are needing to be sent, but it's a reminder that you need to do something before you move onto the next Step.
+
+### Load Checklist
+Select which Checklist you want to use and click on Load, this will remove the existing Checklist and load the new one.
+
+### Delete Checklist
+Deletes the selected Checklist.
